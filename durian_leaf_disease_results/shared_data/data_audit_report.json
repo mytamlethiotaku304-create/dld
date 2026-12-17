@@ -1,0 +1,26 @@
+{
+  "data_dir": "/content/dld/Dataset Durian Leaf Disease",
+  "total_scanned_valid": 4430,
+  "total_bad_images": 0,
+  "total_anomalies_flagged": 0,
+  "exact_sha256_duplicates_removed": 0,
+  "sha256_label_conflicts": 0,
+  "near_dup_hamming_threshold": 4,
+  "near_dup_rgb_mae_threshold": 12.0,
+  "burst_hash_threshold": 12,
+  "burst_rgb_corr_threshold": 0.82,
+  "burst_rgb_mae_threshold": 19.0,
+  "near_dup_pairs_found": 1,
+  "near_dup_cross_split_clusters": 0,
+  "near_dup_cross_class_clusters": 0,
+  "near_dup_cross_split_removed": 0,
+  "clean_total_images": 4430,
+  "clean_split_counts": {
+    "train": 3098,
+    "val": 443,
+    "test": 889
+  },
+  "train_imbalance_ratio": 1.3281,
+  "non_rgb_count": 0,
+  "exif_rotated_count": 0
+}

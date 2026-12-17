@@ -1,0 +1,2 @@
+﻿model_name,num_test_samples,test_loss,test_accuracy,top2_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,total_params,trainable_params,inference_ms_per_image,best_val_loss,best_stage,best_epoch_in_stage,best_global_epoch,total_epochs_trained,best_val_accuracy
+VGG16,889,0.3952394127845764,0.8886389201349831,0.9651293754577637,0.8895570249113632,0.8843103933078448,0.8854088323001813,0.8873910180782545,14983493,7345669,5.656,0.41498270630836487,fine_tuning,18,30,30,0.8623024821281433

@@ -1,0 +1,196 @@
+[
+  {
+    "model_name": "CNN_Baseline",
+    "num_test_samples": 889,
+    "test_loss": 1.3309246301651,
+    "test_accuracy": 0.5028121484814398,
+    "top2_accuracy": 0.7345331907272339,
+    "macro_precision": 0.5797293516106179,
+    "macro_recall": 0.5061791557159376,
+    "macro_f1": 0.48312988928384576,
+    "weighted_f1": 0.48208183924939213,
+    "total_params": 4986981,
+    "trainable_params": 4980453,
+    "inference_ms_per_image": 2.836,
+    "best_val_loss": 1.3237082958221436,
+    "best_stage": "scratch_training",
+    "best_epoch_in_stage": 9,
+    "best_global_epoch": 9,
+    "total_epochs_trained": 19,
+    "best_val_accuracy": 0.4920993149280548,
+    "config": {
+      "epochs": 40,
+      "initial_lr": 0.001,
+      "min_lr": 1e-06,
+      "force_class_weight": false
+    }
+  },
+  {
+    "model_name": "MobileNetV2",
+    "num_test_samples": 889,
+    "test_loss": 0.6551377177238464,
+    "test_accuracy": 0.7930258717660292,
+    "top2_accuracy": 0.926884114742279,
+    "macro_precision": 0.7885936780373626,
+    "macro_recall": 0.7889112574985285,
+    "macro_f1": 0.786764490170882,
+    "weighted_f1": 0.7912556545157572,
+    "total_params": 2926149,
+    "trainable_params": 2173253,
+    "inference_ms_per_image": 5.327,
+    "best_val_loss": 0.6601834893226624,
+    "best_stage": "fine_tuning",
+    "best_epoch_in_stage": 18,
+    "best_global_epoch": 30,
+    "total_epochs_trained": 30,
+    "best_val_accuracy": 0.7832956910133362,
+    "config": {
+      "stage1_epochs": 12,
+      "stage2_epochs": 18,
+      "stage1_lr": 0.001,
+      "stage2_lr": 1e-05,
+      "min_lr": 1e-07,
+      "unfreeze": {
+        "mode": "last_n",
+        "last_n": 30
+      },
+      "force_class_weight": false
+    }
+  },
+  {
+    "model_name": "MobileNetV3Large",
+    "num_test_samples": 889,
+    "test_loss": 0.5501084923744202,
+    "test_accuracy": 0.8143982002249719,
+    "top2_accuracy": 0.9426321983337402,
+    "macro_precision": 0.8131173645668814,
+    "macro_recall": 0.8110709708622645,
+    "macro_f1": 0.8082483220121922,
+    "weighted_f1": 0.8114586809807492,
+    "total_params": 3498117,
+    "trainable_params": 2083813,
+    "inference_ms_per_image": 5.096,
+    "best_val_loss": 0.5873108506202698,
+    "best_stage": "fine_tuning",
+    "best_epoch_in_stage": 18,
+    "best_global_epoch": 30,
+    "total_epochs_trained": 30,
+    "best_val_accuracy": 0.8081263899803162,
+    "config": {
+      "stage1_epochs": 12,
+      "stage2_epochs": 18,
+      "stage1_lr": 0.001,
+      "stage2_lr": 1e-05,
+      "min_lr": 1e-07,
+      "unfreeze": {
+        "mode": "last_n",
+        "last_n": 30
+      },
+      "force_class_weight": false
+    }
+  },
+  {
+    "model_name": "VGG16",
+    "num_test_samples": 889,
+    "test_loss": 0.3952394127845764,
+    "test_accuracy": 0.8886389201349831,
+    "top2_accuracy": 0.9651293754577637,
+    "macro_precision": 0.8895570249113632,
+    "macro_recall": 0.8843103933078448,
+    "macro_f1": 0.8854088323001813,
+    "weighted_f1": 0.8873910180782545,
+    "total_params": 14983493,
+    "trainable_params": 7345669,
+    "inference_ms_per_image": 5.656,
+    "best_val_loss": 0.41498270630836487,
+    "best_stage": "fine_tuning",
+    "best_epoch_in_stage": 18,
+    "best_global_epoch": 30,
+    "total_epochs_trained": 30,
+    "best_val_accuracy": 0.8623024821281433,
+    "config": {
+      "stage1_epochs": 12,
+      "stage2_epochs": 18,
+      "stage1_lr": 0.001,
+      "stage2_lr": 1e-05,
+      "min_lr": 1e-07,
+      "unfreeze": {
+        "mode": "prefixes",
+        "prefixes": [
+          "block5_"
+        ]
+      },
+      "force_class_weight": false
+    }
+  },
+  {
+    "model_name": "ResNet50",
+    "num_test_samples": 889,
+    "test_loss": 0.4832652509212494,
+    "test_accuracy": 0.8695163104611924,
+    "top2_accuracy": 0.9595050811767578,
+    "macro_precision": 0.8730145083576023,
+    "macro_recall": 0.8661518705842994,
+    "macro_f1": 0.8639426573489933,
+    "weighted_f1": 0.866594107353599,
+    "total_params": 24655237,
+    "trainable_params": 16012293,
+    "inference_ms_per_image": 8.154,
+    "best_val_loss": 0.503455638885498,
+    "best_stage": "fine_tuning",
+    "best_epoch_in_stage": 16,
+    "best_global_epoch": 28,
+    "total_epochs_trained": 30,
+    "best_val_accuracy": 0.8690744638442993,
+    "config": {
+      "stage1_epochs": 12,
+      "stage2_epochs": 18,
+      "stage1_lr": 0.001,
+      "stage2_lr": 1e-05,
+      "min_lr": 1e-07,
+      "unfreeze": {
+        "mode": "prefixes",
+        "prefixes": [
+          "conv5_"
+        ]
+      },
+      "force_class_weight": false
+    }
+  },
+  {
+    "model_name": "DenseNet121",
+    "num_test_samples": 889,
+    "test_loss": 0.3857226073741913,
+    "test_accuracy": 0.8818897637795275,
+    "top2_accuracy": 0.9696288108825684,
+    "macro_precision": 0.8800325620137336,
+    "macro_recall": 0.8775164760389998,
+    "macro_f1": 0.8781429709431727,
+    "weighted_f1": 0.8812381895392541,
+    "total_params": 7572549,
+    "trainable_params": 5986309,
+    "inference_ms_per_image": 12.97,
+    "best_val_loss": 0.35136497020721436,
+    "best_stage": "fine_tuning",
+    "best_epoch_in_stage": 18,
+    "best_global_epoch": 30,
+    "total_epochs_trained": 30,
+    "best_val_accuracy": 0.8848758339881897,
+    "config": {
+      "stage1_epochs": 12,
+      "stage2_epochs": 18,
+      "stage1_lr": 0.001,
+      "stage2_lr": 5e-06,
+      "min_lr": 1e-07,
+      "unfreeze": {
+        "mode": "prefixes",
+        "prefixes": [
+          "conv4_",
+          "pool4_",
+          "conv5_"
+        ]
+      },
+      "force_class_weight": false
+    }
+  }
+]

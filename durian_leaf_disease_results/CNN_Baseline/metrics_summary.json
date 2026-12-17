@@ -1,0 +1,26 @@
+{
+  "model_name": "CNN_Baseline",
+  "num_test_samples": 889,
+  "test_loss": 1.3309246301651,
+  "test_accuracy": 0.5028121484814398,
+  "top2_accuracy": 0.7345331907272339,
+  "macro_precision": 0.5797293516106179,
+  "macro_recall": 0.5061791557159376,
+  "macro_f1": 0.48312988928384576,
+  "weighted_f1": 0.48208183924939213,
+  "total_params": 4986981,
+  "trainable_params": 4980453,
+  "inference_ms_per_image": 2.836,
+  "best_val_loss": 1.3237082958221436,
+  "best_stage": "scratch_training",
+  "best_epoch_in_stage": 9,
+  "best_global_epoch": 9,
+  "total_epochs_trained": 19,
+  "best_val_accuracy": 0.4920993149280548,
+  "config": {
+    "epochs": 40,
+    "initial_lr": 0.001,
+    "min_lr": 1e-06,
+    "force_class_weight": false
+  }
+}

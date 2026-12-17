@@ -1,0 +1,34 @@
+{
+  "model_name": "ResNet50",
+  "num_test_samples": 889,
+  "test_loss": 0.4832652509212494,
+  "test_accuracy": 0.8695163104611924,
+  "top2_accuracy": 0.9595050811767578,
+  "macro_precision": 0.8730145083576023,
+  "macro_recall": 0.8661518705842994,
+  "macro_f1": 0.8639426573489933,
+  "weighted_f1": 0.866594107353599,
+  "total_params": 24655237,
+  "trainable_params": 16012293,
+  "inference_ms_per_image": 8.154,
+  "best_val_loss": 0.503455638885498,
+  "best_stage": "fine_tuning",
+  "best_epoch_in_stage": 16,
+  "best_global_epoch": 28,
+  "total_epochs_trained": 30,
+  "best_val_accuracy": 0.8690744638442993,
+  "config": {
+    "stage1_epochs": 12,
+    "stage2_epochs": 18,
+    "stage1_lr": 0.001,
+    "stage2_lr": 1e-05,
+    "min_lr": 1e-07,
+    "unfreeze": {
+      "mode": "prefixes",
+      "prefixes": [
+        "conv5_"
+      ]
+    },
+    "force_class_weight": false
+  }
+}

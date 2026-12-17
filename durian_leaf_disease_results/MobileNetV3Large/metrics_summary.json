@@ -1,0 +1,32 @@
+{
+  "model_name": "MobileNetV3Large",
+  "num_test_samples": 889,
+  "test_loss": 0.5501084923744202,
+  "test_accuracy": 0.8143982002249719,
+  "top2_accuracy": 0.9426321983337402,
+  "macro_precision": 0.8131173645668814,
+  "macro_recall": 0.8110709708622645,
+  "macro_f1": 0.8082483220121922,
+  "weighted_f1": 0.8114586809807492,
+  "total_params": 3498117,
+  "trainable_params": 2083813,
+  "inference_ms_per_image": 5.096,
+  "best_val_loss": 0.5873108506202698,
+  "best_stage": "fine_tuning",
+  "best_epoch_in_stage": 18,
+  "best_global_epoch": 30,
+  "total_epochs_trained": 30,
+  "best_val_accuracy": 0.8081263899803162,
+  "config": {
+    "stage1_epochs": 12,
+    "stage2_epochs": 18,
+    "stage1_lr": 0.001,
+    "stage2_lr": 1e-05,
+    "min_lr": 1e-07,
+    "unfreeze": {
+      "mode": "last_n",
+      "last_n": 30
+    },
+    "force_class_weight": false
+  }
+}

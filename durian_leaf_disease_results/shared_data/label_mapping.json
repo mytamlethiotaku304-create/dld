@@ -1,0 +1,24 @@
+{
+  "num_classes": 5,
+  "class_names": [
+    "ALGAL_LEAF_SPOT",
+    "ALLOCARIDARA_ATTACK",
+    "HEALTHY_LEAF",
+    "LEAF_BLIGHT",
+    "PHOMOPSIS_LEAF_SPOT"
+  ],
+  "class_to_index": {
+    "ALGAL_LEAF_SPOT": 0,
+    "ALLOCARIDARA_ATTACK": 1,
+    "HEALTHY_LEAF": 2,
+    "LEAF_BLIGHT": 3,
+    "PHOMOPSIS_LEAF_SPOT": 4
+  },
+  "index_to_class": {
+    "0": "ALGAL_LEAF_SPOT",
+    "1": "ALLOCARIDARA_ATTACK",
+    "2": "HEALTHY_LEAF",
+    "3": "LEAF_BLIGHT",
+    "4": "PHOMOPSIS_LEAF_SPOT"
+  }
+}

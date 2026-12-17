@@ -1,0 +1,2 @@
+﻿model_name,num_test_samples,test_loss,test_accuracy,top2_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,total_params,trainable_params,inference_ms_per_image,best_val_loss,best_stage,best_epoch_in_stage,best_global_epoch,total_epochs_trained,best_val_accuracy
+DenseNet121,889,0.3857226073741913,0.8818897637795275,0.9696288108825684,0.8800325620137336,0.8775164760389998,0.8781429709431727,0.8812381895392541,7572549,5986309,12.97,0.35136497020721436,fine_tuning,18,30,30,0.8848758339881897

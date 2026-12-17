@@ -1,0 +1,36 @@
+{
+  "model_name": "DenseNet121",
+  "num_test_samples": 889,
+  "test_loss": 0.3857226073741913,
+  "test_accuracy": 0.8818897637795275,
+  "top2_accuracy": 0.9696288108825684,
+  "macro_precision": 0.8800325620137336,
+  "macro_recall": 0.8775164760389998,
+  "macro_f1": 0.8781429709431727,
+  "weighted_f1": 0.8812381895392541,
+  "total_params": 7572549,
+  "trainable_params": 5986309,
+  "inference_ms_per_image": 12.97,
+  "best_val_loss": 0.35136497020721436,
+  "best_stage": "fine_tuning",
+  "best_epoch_in_stage": 18,
+  "best_global_epoch": 30,
+  "total_epochs_trained": 30,
+  "best_val_accuracy": 0.8848758339881897,
+  "config": {
+    "stage1_epochs": 12,
+    "stage2_epochs": 18,
+    "stage1_lr": 0.001,
+    "stage2_lr": 5e-06,
+    "min_lr": 1e-07,
+    "unfreeze": {
+      "mode": "prefixes",
+      "prefixes": [
+        "conv4_",
+        "pool4_",
+        "conv5_"
+      ]
+    },
+    "force_class_weight": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "model_name": "MobileNetV2",
+  "num_test_samples": 889,
+  "test_loss": 0.6551377177238464,
+  "test_accuracy": 0.7930258717660292,
+  "top2_accuracy": 0.926884114742279,
+  "macro_precision": 0.7885936780373626,
+  "macro_recall": 0.7889112574985285,
+  "macro_f1": 0.786764490170882,
+  "weighted_f1": 0.7912556545157572,
+  "total_params": 2926149,
+  "trainable_params": 2173253,
+  "inference_ms_per_image": 5.327,
+  "best_val_loss": 0.6601834893226624,
+  "best_stage": "fine_tuning",
+  "best_epoch_in_stage": 18,
+  "best_global_epoch": 30,
+  "total_epochs_trained": 30,
+  "best_val_accuracy": 0.7832956910133362,
+  "config": {
+    "stage1_epochs": 12,
+    "stage2_epochs": 18,
+    "stage1_lr": 0.001,
+    "stage2_lr": 1e-05,
+    "min_lr": 1e-07,
+    "unfreeze": {
+      "mode": "last_n",
+      "last_n": 30
+    },
+    "force_class_weight": false
+  }
+}

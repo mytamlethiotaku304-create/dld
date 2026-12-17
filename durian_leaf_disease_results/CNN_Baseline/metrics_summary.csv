@@ -1,0 +1,2 @@
+﻿model_name,num_test_samples,test_loss,test_accuracy,top2_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,total_params,trainable_params,inference_ms_per_image,best_val_loss,best_stage,best_epoch_in_stage,best_global_epoch,total_epochs_trained,best_val_accuracy
+CNN_Baseline,889,1.3309246301651,0.5028121484814398,0.7345331907272339,0.5797293516106179,0.5061791557159376,0.48312988928384576,0.48208183924939213,4986981,4980453,2.836,1.3237082958221436,scratch_training,9,9,19,0.4920993149280548
